@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CodeLens
 
 **A software knowledge graph that answers "what breaks if I change this?"**
@@ -218,3 +219,6 @@ cd frontend && npx tsc --noEmit                         # types
 ## License
 
 See [LICENSE](LICENSE).
+=======
+# Code-Lens
+>>>>>>> 25cc26f5b57d34b5cefa9282ef11f0f63c161ce9
