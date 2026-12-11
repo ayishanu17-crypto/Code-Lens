@@ -312,6 +312,9 @@ export interface MemoryComparisonResult {
     memories_count: number;
     confidence: number;
   };
+  improvement_summary: string;
+}
+
 export interface FreshnessInfo {
   level: "Recent" | "Aging" | "Historical";
   days_ago: number;

@@ -2,6 +2,10 @@ import type {
   AnalyzeResponse,
   BlastResult,
   Explanation,
+  HindsightHealth,
+  HindsightOverview,
+  MemoryAwareAnalysisResult,
+  MemoryComparisonResult,
   QueryResult,
   ViewSpec,
 } from "./types";
